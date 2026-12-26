@@ -23,7 +23,7 @@
 <div class="note">🐾 <b>A part of the sale will be donated to feed animals.</b> Your purchase will also help put food in front of hungry, voiceless beings.</div>
 <a class="btn" href="mailto:amanbhatiakkr@gmail.com?subject=Domain%20Offer">✉ Make an Offer</a>
 <button class="btn ghost" onclick="navigator.clipboard.writeText('amanbhatiakkr@gmail.com');this.textContent='Copied'">Copy Email</button>
-<button class="btn ghost" id="play">▶ Play Radha Audio</button>
+
 <audio id="audio" src="audio-small.mp3" loop preload="metadata"></audio>
 <p>Contact: <b style="color:#fcd34d">amanbhatiakkr@gmail.com</b>
 </p>
@@ -53,7 +53,7 @@
 <hr>
 <small>Serious enquiries only, please. This is a private domain sale by the domain owner and is not affiliated with or endorsed by Shri Premanand Ji Maharaj or his ashram.</small>
 </section>
-<script>document.getElementById('play').onclick=()=>{let a=document.getElementById('audio');a.paused?a.play():a.pause()}; encrypted-media" allowfullscreen style="border:0;border-radius:16px;margin-top:20px">
+<script>const a=document.getElementById('audio');const playAudio=()=>{a.play().catch(()=>{})};window.addEventListener('load',playAudio); encrypted-media" allowfullscreen style="border:0;border-radius:16px;margin-top:20px">
 </iframe>';this.style.display='none'}</script>
 </body>
 </html>
